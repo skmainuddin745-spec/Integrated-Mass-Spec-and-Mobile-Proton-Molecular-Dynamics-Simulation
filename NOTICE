@@ -1,0 +1,71 @@
+AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PROVENANCE NOTICE
+Repository : https://github.com/skmainuddin745-spec/Integrated-Mass-Spec-and-Mobile-Proton-Molecular-Dynamics-Simulation
+Author     : SK Mainuddin (sk.mainuddin745@gmail.com)
+Copyright  : (c) 2026 SK Mainuddin. All Rights Reserved.
+Sealed UTC : 2026-12-30T14:41:28Z
+Policy     : Restricted Read-Only Academic Inspection | No Copying, Derivatives, Commercial Use, or AI/ML/TDM Ingestion
+
+================================================================================
+SHA-256 FILE PROVENANCE MANIFEST (61 files)
+================================================================================
+c55a71c9c37ccc7048777a515530c239139abba83fb387915930019604e8bf60  .gitignore
+f5c66a8162a0a60aa7345efb3d094c2eb7d1c6b39b2d1bf4fe872e1b505b0d5e  01_protein_only/myo9plus/em.mdp
+68afc6a83cf06f5e861abd01db7c9f46c19a44077a028a7ac4333db09a7f1227  01_protein_only/myo9plus/energy_terms_myo9+.xvg
+b3dd992eb2552f7712a7ce0148b659455ce7c6e93805ed5300fa738319272f15  01_protein_only/myo9plus/glp.itp
+c3fd373e722df0fb303378b5004a1d23cad53c22eb8064d7e635f36b08e38779  01_protein_only/myo9plus/glp.prm
+6e0c9b1ad0e82c5cf041d8296a39552443043250e4fc2a967d186c58ca7c55a3  01_protein_only/myo9plus/index.ndx
+6c65a542e15a3f56e3272685008293018165eaeec4677b2cde937781886e00fe  01_protein_only/myo9plus/md.mdp
+c2006287b6956a1ee2aa91a1b1a428e59b5d70556db2116fc2b575aee2431b75  01_protein_only/myo9plus/nvt.mdp
+aaea8a01aeb88fed97475b7b364e2496f792bb72493727652397195addaadfa6  01_protein_only/myo9plus/pos.itp
+fa3b305b72a1efddd2380c3d7631ffdcbd8341e839dd10480f0600c5a149bdb5  01_protein_only/myo9plus/pos.prm
+30dc50971a0e871f757b929dd42b7ba63cade0d464ff893d09bb5916cc949a7d  01_protein_only/myo9plus/posre_Other2.itp
+aed0ff7b3294a0320d9eb310c09eaaad71405b26a7b23759962f6cba355ca31b  01_protein_only/myo9plus/posre_Protein.itp
+e6e533467e136455e4ff187412ee6b86cbd5cbfedcb43daa6b819c1e5ee2783f  01_protein_only/myo9plus/protein.pdb
+35e1ebc39de079dda95d430a334c69f53f07b87f83b4cda07dccdfe176c1521d  01_protein_only/myo9plus/topol.top
+af537add8257a5de18396d5705f1768e6c8adc5667e1bef268939bf90a3b1fcf  01_protein_only/myo9plus/topol_Other2.itp
+94c3da9b7679600b47916efcbd32b6e1de3fa39271322ad106938fbc30e4e7a0  01_protein_only/myo9plus/topol_Protein.itp
+06e3f640e4a5ada22c7e9db957deaa2255f37b5c259c79771b7129dab0df7af3  02_with_herbicide_ligand/cyt10plus_lig/md.gro
+2fee6b69d82446a36a4d36d8c37fba253904e708358faa3d62f85eb52386994d  02_with_herbicide_ligand/cyt9plus_lig/initial.pdb
+671a00ebee777c0bfcc2623052e6a6033bb42509f60900d8cf9abec899e2ffa1  02_with_herbicide_ligand/cyt9plus_lig/md.gro
+1134ad2b2443ca4e866d79cbc23df20fa9f9941eec46e69324e3f0e580ca557f  02_with_herbicide_ligand/myo9plus_lig/md.gro
+11096bca2eaa9503ef35caac1f379887952323c844038a5de8a3784609311278  03_analysis_scripts/README_interaction_analysis.md
+8e4a86fccea1f0b0bc0bbbe6df7a6db9bcb524c3846a271b2a3944b8eb73f753  03_analysis_scripts/RMSF.txt
+524f74c572968660fdbdf954d1e54380930ccf3e984e5ad42fcf47ed5bc20a47  03_analysis_scripts/gyr_radius.tcl
+711d71436f179c14fc1939cbafce239e69192570cae3a856586e9f47f6e5836f  03_analysis_scripts/resinteractionanalysis.py
+0afba2acf70e6ed8ebc383c320440df22a5883eda7eff6db8f28e3d53e2d5218  03_analysis_scripts/rog_loop_dcd.tcl
+c15d61dacd8086afd9a5ba2704cf26c525c73ab18c5c37b710d252bdebd3c3fa  03_analysis_scripts/sasa.tcl
+3ad064779e3ae54b21094426e530b1c4a37abe7be4ffcdae251bd7e315aa5597  04_pca_ms_analysis/cyt-10/em.gro
+35b85beba7e9f3455d509e437431c1fbb7aecd38804a869a92603d82fae0e6de  04_pca_ms_analysis/cyt-10/md.mdp
+1d0c0e6b09a1358cbc9fa4b0698704c76be5b333969fbef650b056fcabd1e252  04_pca_ms_analysis/cyt-10/nvt.gro
+c95c84fe005c6c6f2c316e497229670226d931498873963c72f1c2eb834c6b6c  04_pca_ms_analysis/cyt-10/nvt.mdp
+0c2ab40e6a0e603ae26afc9b1b5f56eff7544fdbd11ba57767166e491f6ffe0d  04_pca_ms_analysis/cyt-10/posre_Protein.itp
+9ac9d8f9dad87a394d27847562493596524575e0cf3c2bd8c06b688851688d53  04_pca_ms_analysis/cyt-10/solvated_box.gro
+f714a6641c6d157946bd69f6ee0fbc14d02bb7209bd48a66d64d6efd24fcc368  04_pca_ms_analysis/cyt-10/topol.top
+e5b5d4d6fab10bcf6f2562b9ac2417cb8f5f201da558c5b3a353eea71b616ba7  04_pca_ms_analysis/cyt-10/topol_Other2.itp
+63eaf08902cecfef11dfd45e209c1bc59da8a62aaa5e05b6fab17109dfb1699e  04_pca_ms_analysis/cyt-10/topol_Protein.itp
+835e7e9184637323e890a41db8b7dc0558966041d1011baa3fc33b5cfb70ff5d  04_pca_ms_analysis/cyt-9/em.gro
+be5888551a79f070c285d6717fc735fcc336c5107b46ec9889b49832f6766bb8  04_pca_ms_analysis/cyt-9/md.mdp
+ad4f99bbc7f6840c44602e86ab864e031f911882f6d9b1db1a1a0cbe98171eb8  04_pca_ms_analysis/cyt-9/nvt.gro
+b3c57cf72c450cf62913de461a15ac265d30ccaae359886f5c4f6eac7a1ce906  04_pca_ms_analysis/cyt-9/nvt.mdp
+cb08cc6c7336298d872eedf3c31ecce9a19bb49d690405613c2763f44989c6e4  04_pca_ms_analysis/cyt-9/posre_Protein.itp
+5da25f71a8bbc8bd47d37797702ede5e942916d85a876000f7a9e16f6e10e84c  04_pca_ms_analysis/cyt-9/solvated_box.gro
+d2a1a494a6a174203c5978764fc022252ab2ca6d7ae6049d8c6b7a8ff88399be  04_pca_ms_analysis/cyt-9/topol.top
+6e88e110ad346d548c6d5083ab063253f8900fd7e7bdc22acf932896141ea2dd  04_pca_ms_analysis/cyt-9/topol_Other2.itp
+9c9b9e1f3ffa7c3332ee0d4da7aabb5505a068f98ab6145a9cd5e754f5f36c14  04_pca_ms_analysis/cyt-9/topol_Protein.itp
+9c8a65246e045b5ba01a6b4617b0892e2eba997533a9b7aba5a7a3b5ff3c6571  04_pca_ms_analysis/lig-cyt-10/topol.top
+b7d73b6ce2c5915085c5943f1b5a1559a9a6f5db6aafdf1be731a68db842cc1c  04_pca_ms_analysis/lig-cyt-9/topol.top
+a54287acc7369cf5c2beaea95379692edd5cd620542e8137a8d6bef903a4b8c7  04_pca_ms_analysis/lig-myo/topol.top
+11b1a80da3b964489e0e2764e4e0bd4e47e0f869c130cfcd5f710efee6cdabaf  04_pca_ms_analysis/myo/-old.top
+ae64e5e4280dce3e808e1ff6562d4b9b256108d5e2187121a93afa08a391735e  04_pca_ms_analysis/myo/em.gro
+6c65a542e15a3f56e3272685008293018165eaeec4677b2cde937781886e00fe  04_pca_ms_analysis/myo/md.mdp
+d14fd85f45ade0fe9f4b6e10315d149415d8f04b29343e6b2ca85c5b3851fc9b  04_pca_ms_analysis/myo/nvt.gro
+c2006287b6956a1ee2aa91a1b1a428e59b5d70556db2116fc2b575aee2431b75  04_pca_ms_analysis/myo/nvt.mdp
+aaea8a01aeb88fed97475b7b364e2496f792bb72493727652397195addaadfa6  04_pca_ms_analysis/myo/pos.itp
+fa3b305b72a1efddd2380c3d7631ffdcbd8341e839dd10480f0600c5a149bdb5  04_pca_ms_analysis/myo/pos.prm
+aed0ff7b3294a0320d9eb310c09eaaad71405b26a7b23759962f6cba355ca31b  04_pca_ms_analysis/myo/posre_Protein.itp
+e6e533467e136455e4ff187412ee6b86cbd5cbfedcb43daa6b819c1e5ee2783f  04_pca_ms_analysis/myo/protein.pdb
+49c7442540063827423ef2db0d81c49322b0de356ca997ff908047aa25d51698  04_pca_ms_analysis/myo/solvated_box.gro
+35e1ebc39de079dda95d430a334c69f53f07b87f83b4cda07dccdfe176c1521d  04_pca_ms_analysis/myo/topol.top
+af537add8257a5de18396d5705f1768e6c8adc5667e1bef268939bf90a3b1fcf  04_pca_ms_analysis/myo/topol_Other2.itp
+94c3da9b7679600b47916efcbd32b6e1de3fa39271322ad106938fbc30e4e7a0  04_pca_ms_analysis/myo/topol_Protein.itp
+bd5eefcb07a712db837c5542aee88658e7782b66294f8bbddeb311c1b58c1309  README.md

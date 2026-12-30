@@ -1,21 +1,50 @@
-﻿MIT License
+Copyright (c) 2026 SK Mainuddin (https://github.com/skmainuddin745-spec)
+All rights reserved.
 
-Copyright (c) 2026 Sk. Mainuddin
+================================================================================
+RESTRICTED ACADEMIC INSPECTION & ANTI-AI / TDM LICENSE
+Repository: Integrated-Mass-Spec-and-Mobile-Proton-Molecular-Dynamics-Simulation
+================================================================================
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. OWNERSHIP & COPYRIGHT
+All original source code, scripts, computational workflows, mathematical models,
+configurations, figures, documentation, and architectural designs in this
+repository (the "Work") are the exclusive intellectual property of SK Mainuddin.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. STRICTLY LIMITED READ-ONLY INSPECTION PERMISSION
+This repository is made visible solely for non-commercial read-only inspection
+by academic admissions committees, researchers, peer reviewers, and prospective
+employers evaluating SK Mainuddin's portfolio.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. PROHIBITED USES (WITHOUT PRIOR WRITTEN PERMISSION)
+No license or right is granted to copy, reuse, adapt, redistribute, or
+commercialize the Work. Without explicit prior written authorization from
+SK Mainuddin, you may NOT:
+  (a) Copy, reproduce, fork for redistribution, modify, merge, publish,
+      sublicense, or sell any portion of the Work or derivative works;
+  (b) Incorporate any code, architecture, parameters, or design from the Work
+      into commercial, proprietary, or redistributed open-source software;
+  (c) Remove, alter, or obscure copyright notices, authorship metadata, or
+      cryptographic provenance manifests (NOTICE).
+
+4. EXPRESS AI / ML / CODING-AGENT & TEXT AND DATA MINING (TDM) OPT-OUT
+SK Mainuddin expressly reserves all rights with respect to Text and Data Mining
+(TDM) under Article 4(3) of Directive (EU) 2019/790 (EU DSM Directive) and all
+comparable international copyright laws.
+
+Without prior written permission, automated systems, web scrapers, crawlers,
+AI/ML training pipelines, Large Language Models (LLMs), retrieval-augmented
+indexing systems (RAG), and AI coding agents are strictly prohibited from:
+  - Scraping, ingesting, indexing, or harvesting this repository for dataset
+    construction, model pre-training, fine-tuning, or distillation;
+  - Copying, reproducing, refactoring, or synthesizing derivative codebases
+    from this repository on behalf of third parties.
+
+5. THIRD-PARTY COMPONENTS
+Any third-party libraries, force fields, datasets, or open-source dependencies
+referenced by this project remain subject to their respective licences.
+
+6. LICENSING & PERMISSIONS CONTACT
+For academic collaboration, licensing, or formal permission requests:
+  SK Mainuddin — sk.mainuddin745@gmail.com
+  https://github.com/skmainuddin745-spec/Integrated-Mass-Spec-and-Mobile-Proton-Molecular-Dynamics-Simulation

@@ -1,0 +1,11 @@
+# Standardized AI / ML Training & Automated Scraping Opt-Out Policy
+# Owner: SK Mainuddin (https://github.com/skmainuddin745-spec)
+# Express TDM Rights Reservation under EU DSM Directive (EU) 2019/790 Art. 4(3)
+
+User-Agent: *
+Disallow: /
+
+# Prohibited automated activities without prior written consent:
+# - LLM / Foundation Model pre-training, fine-tuning, or alignment datasets
+# - Automated code cloning, refactoring, or derivative synthesis by AI agents
+# - Commercial RAG indexing or dataset harvesting
