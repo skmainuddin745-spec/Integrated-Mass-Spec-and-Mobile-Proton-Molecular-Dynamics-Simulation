@@ -1,6 +1,8 @@
 # Cytochrome c & Myoglobin  -  Mobile Proton Molecular Dynamics Simulation Study
 ### *An Integrated Mass Spectrometry and MD Simulation Approach to Elucidate Protein-Herbicide Interactions*
 
+[![Watch Simulation Video Demo](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20Watch%20Simulation%20Video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=c0es3jq0VmQ)
+
 > **GROMACS input files, selected outputs and analysis scripts from gas-phase mobile-proton MD of Cytochrome c (cyt9+, cyt10+) and Myoglobin (myo9+), alone and with the herbicide glyphosate, supporting a combined mass-spectrometry and simulation study of protein-herbicide binding.**
 
 ---
